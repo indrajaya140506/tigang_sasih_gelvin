@@ -178,9 +178,16 @@ export default function Ucapan() {
   };
 
   return (
-    <section
+    <motion.section
       id="ucapan"
       className="relative w-full bg-white px-4 py-16 sm:py-20"
+      initial={{ opacity: 0, y: 45 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.15 }}
+      transition={{
+        duration: 0.9,
+        ease: [0.22, 1, 0.36, 1],
+      }}
     >
       <div className="mx-auto max-w-[430px]">
         {/* HEADING */}
@@ -504,6 +511,6 @@ export default function Ucapan() {
           </div>
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }

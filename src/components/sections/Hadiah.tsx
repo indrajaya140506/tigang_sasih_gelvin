@@ -17,9 +17,16 @@ export default function Hadiah() {
   };
 
   return (
-    <section
+    <motion.section
       id="hadiah"
-      className="relative w-full bg-white px-5 py-20 sm:py-24"
+      className="relative w-full overflow-hidden bg-white px-5 py-20 sm:py-24"
+      initial={{ opacity: 0, y: 45 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.15 }}
+      transition={{
+        duration: 0.9,
+        ease: [0.22, 1, 0.36, 1],
+      }}
     >
       {/* Curved Top - Soft Brown */}
       <div className="absolute top-0 left-0 z-10 w-full overflow-hidden leading-[0]">
@@ -32,6 +39,7 @@ export default function Hadiah() {
           <path d="M0,0 H1440 V15 Q720,65 0,15 Z" fill="#241812" />
         </svg>
       </div>
+
       <div className="mx-auto flex max-w-md flex-col items-center text-center">
         {/* Heading */}
         <p
@@ -159,7 +167,7 @@ export default function Hadiah() {
                       className="h-4 w-4"
                     >
                       <rect x="8" y="8" width="12" height="12" rx="2" />
-                      <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 a0 2h1" />
+                      <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1" />
                     </svg>
                   )}
                 </button>
@@ -168,6 +176,6 @@ export default function Hadiah() {
           )}
         </AnimatePresence>
       </div>
-    </section>
+    </motion.section>
   );
 }
