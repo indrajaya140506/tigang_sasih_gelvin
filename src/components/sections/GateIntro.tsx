@@ -98,7 +98,7 @@ export default function GateIntro({ onComplete }: GateIntroProps) {
           style={{ fontFamily: "var(--font-great-vibes-custom)" }}
           className="mt-2 text-4xl font-normal text-[#C5A46D] sm:text-5xl"
         >
-          Gelvin
+          Galvin
         </p>
 
         {/* Typing Date */}

@@ -67,7 +67,7 @@ export default function Gelvin() {
               "0 0 16px rgba(255,255,255,0.4), 0 0 28px rgba(255,255,255,0.15)",
           }}
         >
-          Putu Gelvin Albern Danisvara
+          Putu Galvin Albern Danisvara
         </h2>
 
         {/* Keterangan Orang Tua */}

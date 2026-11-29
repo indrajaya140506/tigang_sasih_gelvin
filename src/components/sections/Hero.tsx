@@ -58,7 +58,7 @@ export default function Hero() {
           style={{ fontFamily: "var(--font-great-vibes-custom)" }}
           className="mt-0 text-4xl font-normal leading-tight text-[#F5EBDD] sm:text-6xl"
         >
-          Gelvin
+          Galvin
         </p>
       </div>
       {/* Curved Bottom Transition */}

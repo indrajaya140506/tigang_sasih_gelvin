@@ -68,7 +68,7 @@ export default function Home({ onOpenInvitation }: HomeProps) {
           style={{ fontFamily: "var(--font-great-vibes-custom)" }}
           className="mt-1 text-4xl font-normal leading-tight text-[#F5EBDD]"
         >
-          Gelvin
+          Galvin
         </p>
       </motion.div>
 

@@ -42,7 +42,7 @@ export default function Footer() {
           style={{ fontFamily: "var(--font-great-vibes-custom)" }}
           className="-mt-28 mb-16 text-5xl font-normal leading-tight text-white sm:text-7xl"
         >
-          Gelvin
+          Galvin
         </h2>
         {/* UCAPAN TERIMA KASIH */}
         <p
