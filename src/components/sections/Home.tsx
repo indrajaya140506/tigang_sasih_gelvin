@@ -6,9 +6,10 @@ import { Mail } from "lucide-react";
 
 interface HomeProps {
   onOpenInvitation: () => void;
+  onStartMusic: () => void;
 }
 
-export default function Home({ onOpenInvitation }: HomeProps) {
+export default function Home({ onOpenInvitation, onStartMusic }: HomeProps) {
   const [guestName, setGuestName] = useState("Nama Undangan");
   const [isOpening, setIsOpening] = useState(false);
 
@@ -86,12 +87,19 @@ export default function Home({ onOpenInvitation }: HomeProps) {
         <h2 className="mt-1 max-w-[90vw] break-words text-[17px] font-semibold text-[#C5A46D] sm:text-lg">
           {guestName}
         </h2>
+
         <p className="mt-1 text-sm font-medium italic sm:text-base">
           di Tempat
         </p>
+
         <motion.button
           type="button"
-          onClick={() => setIsOpening(true)}
+          onClick={() => {
+            if (isOpening) return;
+
+            onStartMusic();
+            setIsOpening(true);
+          }}
           disabled={isOpening}
           whileTap={{ scale: 0.96 }}
           className="mt-5 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-[#806044]/40 px-4 py-2 text-xs font-normal tracking-wide text-white shadow-md backdrop-blur-[2px] transition-colors hover:bg-[#94704F]/55 active:bg-[#A9845D]/65 sm:px-5 sm:py-2.5 sm:text-sm"
