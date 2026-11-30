@@ -52,8 +52,8 @@ export default function Pembuka() {
         }`}
       />
 
-      {/* Content */}
-      <div className="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center">
+      {/* Container Content */}
+      <div className="relative z-10 mx-auto flex w-full max-w-md flex-col items-center rounded-[28px] border border-white/20 bg-black/15 px-6 py-8 text-center text-white backdrop-blur-[2px] sm:px-8 sm:py-10">
         {/* Aksara Bali */}
         <div
           className={`mb-3 transition-all duration-[1500ms] ease-out ${

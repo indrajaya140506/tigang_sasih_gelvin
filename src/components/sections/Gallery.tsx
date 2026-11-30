@@ -9,7 +9,7 @@ export default function Gallery() {
   // Foto gallery (otomatis membaca folder)
   const images = [
     "/images/galery/galery-1.jpg",
-    "/images/galery/galery-1.jpg",
+    "/images/galery/galvin.jpeg",
     "/images/galery/galery-1.jpg",
     "/images/galery/galery-1.jpg",
     "/images/galery/galery-1.jpg",
