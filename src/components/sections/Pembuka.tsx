@@ -53,10 +53,10 @@ export default function Pembuka() {
       />
 
       {/* Container Content */}
-      <div className="relative z-10 mx-auto flex w-full max-w-md flex-col items-center rounded-[28px] border border-white/20 bg-black/15 px-6 py-8 text-center text-white backdrop-blur-[2px] sm:px-8 sm:py-10">
+      <div className="relative z-10 mx-auto flex w-full max-w-md flex-col items-center rounded-[28px] border border-white/20 bg-black/15 px-6 py-8 text-center text-white backdrop-blur-[2px] sm:px-8 sm:py-9">
         {/* Aksara Bali */}
         <div
-          className={`mb-3 transition-all duration-[1500ms] ease-out ${
+          className={`mb-2 transition-all duration-[1500ms] ease-out ${
             isVisible ? "translate-y-0 opacity-100" : "-translate-y-8 opacity-0"
           }`}
         >
@@ -66,13 +66,13 @@ export default function Pembuka() {
             width={320}
             height={120}
             priority
-            className="h-auto w-[160px] object-contain sm:w-[200px] md:w-[230px]"
+            className="h-auto w-[125px] object-contain sm:w-[150px] md:w-[170px]"
           />
         </div>
 
         {/* Om Swastyastu */}
         <h2
-          className={`mb-4 text-[2.1rem] font-normal tracking-wide text-white transition-all duration-[1500ms] delay-300 ease-out sm:text-[2.6rem] md:text-5xl ${
+          className={`mb-3 text-[1.8rem] font-normal tracking-wide text-white transition-all duration-[1500ms] delay-300 ease-out sm:text-[2.1rem] md:text-[2.4rem] ${
             isVisible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
           }`}
           style={{
@@ -85,9 +85,9 @@ export default function Pembuka() {
         {/* Kata Pengantar */}
         <p
           style={{ fontFamily: "var(--font-poppins-custom)" }}
-          className={`mx-auto max-w-3xl text-sm font-normal leading-[1.65] tracking-[0.12em] text-white transition-all duration-[1500ms] delay-700 ease-out sm:text-base ${
+          className={`mx-auto max-w-sm text-xs font-normal leading-[1.8] tracking-[0.08em] text-white sm:text-sm ${
             isVisible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
-          }`}
+          } transition-all duration-[1500ms] delay-700 ease-out`}
         >
           Atas Asung Kertha Wara Nugraha Ida Sang Hyang Widhi Wasa/Tuhan Yang
           Maha Esa kami bermaksud mengundang Bapak/Ibu/Saudara/i pada upacara
