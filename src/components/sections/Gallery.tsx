@@ -12,12 +12,12 @@ export default function Gallery() {
     "/images/galery/3.jpg",
     "/images/galery/1.jpg",
     "/images/galery/flash.jpeg",
-    "/images/galery/5.jpg",
+    "/images/galery/5.jpeg",
     "/images/galery/tu.jpg",
     "/images/galery/7.jpg",
-    "/images/galery/8.jpg",
-    "/images/galery/9.jpg",
-    "/images/galery/10.jpg",
+    "/images/galery/8.jpeg",
+    "/images/galery/9.jpeg",
+    "/images/galery/10.jpeg",
   ];
 
   const closeGallery = () => setActiveImage(null);
