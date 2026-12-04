@@ -7,7 +7,7 @@ export default function Footer() {
     <footer
       className="relative flex min-h-[100svh] w-full flex-col items-center justify-end overflow-hidden bg-black px-6 pb-16 pt-20 text-center sm:pb-20"
       style={{
-        backgroundImage: "url('/images/galvin.jpeg')",
+        backgroundImage: "url('/images/putu.jpg')",
         backgroundSize: "cover",
         backgroundPosition: "center center",
         backgroundRepeat: "no-repeat",

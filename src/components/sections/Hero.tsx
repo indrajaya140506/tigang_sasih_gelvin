@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const photos = ["/images/hero.jpeg", "/images/home.jpeg"];
+const photos = ["/images/hero.jpg"];
 
 export default function Hero() {
   const [currentPhoto, setCurrentPhoto] = useState(0);

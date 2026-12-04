@@ -8,16 +8,16 @@ export default function Gallery() {
 
   // Foto gallery (otomatis membaca folder)
   const images = [
-    "/images/galvin.jpeg",
+    "/images/putu.jpg",
     "/images/galery/3.jpg",
     "/images/galery/1.jpg",
     "/images/galery/flash.jpeg",
-    "/images/intro.jpeg",
-    "/images/pembuka.jpeg",
-    "/images/galery/gel.jpeg",
-    "/images/hero1.jpeg",
-    "/images/galery/2.jpg",
-    "/images/home.jpeg",
+    "/images/galery/5.jpg",
+    "/images/galery/tu.jpg",
+    "/images/galery/7.jpg",
+    "/images/galery/8.jpg",
+    "/images/galery/9.jpg",
+    "/images/galery/10.jpg",
   ];
 
   const closeGallery = () => setActiveImage(null);

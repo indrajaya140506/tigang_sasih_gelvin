@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useState, useRef } from "react";
 
 export default function DetailAcara() {
@@ -77,22 +76,9 @@ export default function DetailAcara() {
     <section
       ref={sectionRef}
       id="detail-acara"
-      className="relative flex min-h-[750px] w-full flex-col items-center justify-center overflow-hidden bg-black px-5 py-20 sm:min-h-[850px]"
+      className="relative flex min-h-[750px] w-full flex-col items-center justify-center overflow-hidden bg-[#241812] px-5 py-20 sm:min-h-[850px]"
     >
-      {/* Background Foto Gelvin */}
-      <Image
-        src="/images/galery/flash.jpeg"
-        alt="Foto Gelvin"
-        fill
-        sizes="100vw"
-        className="object-cover object-center"
-      />
-
-      {/* Overlay Hitam Transparan */}
-      <div className="absolute inset-0 bg-black/45" />
-
-      <div className="relative z-10 mx-auto flex w-full max-w-md flex-col items-center rounded-[28px] border border-white/20 bg-black/15 px-6 py-8 text-center text-white backdrop-blur-[2px]">
-        {/* Deskripsi Undangan */}
+      <div className="relative z-10 mx-auto flex w-full max-w-md flex-col items-center rounded-[28px] border-[3px] border-double border-white/90 bg-black/30 px-6 py-8 text-center text-white shadow-[0_0_12px_rgba(255,255,255,0.25)] backdrop-blur-[2px]">
         <p
           className={`${revealClass(0)} max-w-sm text-sm font-light leading-7 tracking-[0.08em] text-white drop-shadow-[0_1px_3px_rgba(255,255,255,0.25)] sm:text-base`}
           style={{

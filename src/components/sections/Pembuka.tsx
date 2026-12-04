@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Image from "next/image";
 
 export default function Pembuka() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -31,48 +30,26 @@ export default function Pembuka() {
   return (
     <section
       ref={sectionRef}
-      className="relative flex min-h-dvh w-full items-center justify-center overflow-hidden bg-black px-5 py-16 text-center sm:py-20"
+      className="relative flex min-h-dvh w-full items-center justify-center overflow-hidden bg-[#241812] px-5 py-16 text-center sm:py-20"
     >
-      {/* Background Foto dengan Zoom Animation */}
-      <Image
-        src="/images/pembuka.jpeg"
-        alt="Foto pasangan Gelvin"
-        fill
-        priority
-        sizes="100vw"
-        className={`object-cover object-center transition-all duration-[2500ms] ease-out ${
-          isVisible ? "scale-100 opacity-100" : "scale-110 opacity-0"
-        }`}
-      />
-
-      {/* Dark Transparent Overlay */}
-      <div
-        className={`absolute inset-0 bg-black/60 transition-opacity duration-[2000ms] ${
-          isVisible ? "opacity-100" : "opacity-0"
-        }`}
-      />
-
       {/* Container Content */}
-      <div className="relative z-10 mx-auto flex w-full max-w-md flex-col items-center rounded-[28px] border border-white/20 bg-black/15 px-6 py-8 text-center text-white backdrop-blur-[2px] sm:px-8 sm:py-9">
+      <div className="relative z-10 mx-auto flex w-full max-w-md flex-col items-center rounded-[28px] bg-transparent px-6 py-8 text-center text-white sm:px-8 sm:py-9">
         {/* Aksara Bali */}
         <div
           className={`mb-2 transition-all duration-[1500ms] ease-out ${
             isVisible ? "translate-y-0 opacity-100" : "-translate-y-8 opacity-0"
           }`}
         >
-          <Image
+          <img
             src="/images/aksara.png"
             alt="Aksara Bali Om Swastyastu"
-            width={320}
-            height={120}
-            priority
-            className="h-auto w-[125px] object-contain sm:w-[150px] md:w-[170px]"
+            className="h-auto w-[135px] object-contain sm:w-[150px] md:w-[165px]"
           />
         </div>
 
         {/* Om Swastyastu */}
         <h2
-          className={`mb-3 text-[1.8rem] font-normal tracking-wide text-white transition-all duration-[1500ms] delay-300 ease-out sm:text-[2.1rem] md:text-[2.4rem] ${
+          className={`mb-4 text-[1.9rem] font-normal tracking-wide text-white transition-all duration-[1500ms] delay-300 ease-out sm:text-[2.1rem] md:text-[2.3rem] ${
             isVisible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
           }`}
           style={{
@@ -85,7 +62,7 @@ export default function Pembuka() {
         {/* Kata Pengantar */}
         <p
           style={{ fontFamily: "var(--font-poppins-custom)" }}
-          className={`mx-auto max-w-sm text-xs font-normal leading-[1.8] tracking-[0.08em] text-white sm:text-sm ${
+          className={`mx-auto max-w-sm text-[0.78rem] font-normal leading-[1.9] tracking-[0.04em] text-white ${
             isVisible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
           } transition-all duration-[1500ms] delay-700 ease-out`}
         >
@@ -93,6 +70,18 @@ export default function Pembuka() {
           Maha Esa kami bermaksud mengundang Bapak/Ibu/Saudara/i pada upacara
           tigang sasih putra kami.
         </p>
+
+        {/* Tigang Sasih */}
+        <h3
+          className={`mt-8 text-[2rem] font-normal tracking-wide text-white transition-all duration-[1500ms] delay-1000 ease-out sm:text-[2.2rem] md:text-[2.4rem] ${
+            isVisible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
+          }`}
+          style={{
+            fontFamily: "var(--font-cormorant), Georgia, serif",
+          }}
+        >
+          Tigang Sasih
+        </h3>
       </div>
     </section>
   );

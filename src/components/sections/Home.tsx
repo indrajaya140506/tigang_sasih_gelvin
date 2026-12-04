@@ -42,7 +42,7 @@ export default function Home({ onOpenInvitation, onStartMusic }: HomeProps) {
     >
       {/* Background */}
       <img
-        src="/images/home.jpeg"
+        src="/images/sampul.jpeg"
         alt="Foto Gelvin"
         className="absolute inset-0 h-full w-full object-cover object-[center_45%]"
       />

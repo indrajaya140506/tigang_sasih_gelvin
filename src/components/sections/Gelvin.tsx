@@ -35,7 +35,7 @@ export default function Gelvin() {
     >
       {/* Background Foto */}
       <img
-        src="/images/galvin.jpeg"
+        src="/images/putu.jpg"
         alt="Putu Gelvin Albern Danisvara"
         className={`absolute inset-0 h-full w-full object-cover object-[center_40%] transition-opacity duration-[1500ms] ${
           isVisible ? "opacity-100" : "opacity-0"
