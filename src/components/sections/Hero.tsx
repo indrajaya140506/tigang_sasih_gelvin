@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const photos = ["/images/hero.jpeg", "/images/home.jpeg", "/images/hero1.jpeg"];
+const photos = ["/images/hero.jpeg", "/images/home.jpeg"];
 
 export default function Hero() {
   const [currentPhoto, setCurrentPhoto] = useState(0);
@@ -18,7 +18,7 @@ export default function Hero() {
   return (
     <section
       id="undangan"
-      className="relative flex min-h-dvh w-full items-end justify-start overflow-hidden bg-[#493126]"
+      className="relative flex min-h-dvh w-full items-end justify-start overflow-hidden bg-black"
     >
       {/* Background Slideshow */}
       {photos.map((photo, index) => (
@@ -26,7 +26,8 @@ export default function Hero() {
           key={photo}
           src={photo}
           alt="Foto Gelvin"
-          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[1000ms] ${
+          fetchPriority={index === 0 ? "high" : "auto"}
+          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ${
             currentPhoto === index ? "opacity-100" : "opacity-0"
           }`}
         />
