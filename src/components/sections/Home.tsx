@@ -42,14 +42,13 @@ export default function Home({ onOpenInvitation, onStartMusic }: HomeProps) {
     >
       {/* Background */}
       <img
-        src="/images/utu.jpeg"
+        src="/images/home.jpeg"
         alt="Foto Gelvin"
-        className="absolute inset-0 h-full w-full object-cover object-center"
+        className="absolute inset-0 h-full w-full object-cover object-[center_45%]"
       />
 
-      {/* Overlay */}
-      <div className="absolute inset-0 bg-black/45" />
-      <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-black/70" />
+      {/* Overlay Tipis */}
+      <div className="absolute inset-0 bg-black/15" />
 
       {/* Heading */}
       <motion.div

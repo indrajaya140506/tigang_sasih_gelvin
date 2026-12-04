@@ -66,7 +66,7 @@ export default function GateIntro({ onComplete }: GateIntroProps) {
     >
       {/* Background Photo */}
       <img
-        src="/images/gelvin.jpg"
+        src="/images/flash.jpeg"
         alt="Gelvin"
         className="absolute inset-0 h-full w-full object-cover object-center"
       />

@@ -34,23 +34,16 @@ export default function Gelvin() {
       className="relative flex min-h-[750px] w-full items-end justify-center overflow-hidden bg-black sm:min-h-[850px] md:min-h-[900px]"
     >
       {/* Background Foto */}
-      <Image
-        src="/images/gelvin.jpg"
+      <img
+        src="/images/galvin.jpeg"
         alt="Putu Gelvin Albern Danisvara"
-        fill
-        priority={false}
-        sizes="100vw"
-        className={`object-cover object-center transition-all duration-[2000ms] ease-out ${
-          isVisible ? "scale-100 opacity-100" : "scale-110 opacity-0"
-        }`}
-      />
-
-      {/* Overlay Gelap */}
-      <div
-        className={`absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-black/75 transition-opacity duration-[1800ms] ${
+        className={`absolute inset-0 h-full w-full object-cover object-[center_40%] transition-opacity duration-[1500ms] ${
           isVisible ? "opacity-100" : "opacity-0"
         }`}
       />
+
+      {/* Gradasi Gelap di Bawah Foto */}
+      <div className="absolute inset-x-0 bottom-0 z-[1] h-[45%] bg-gradient-to-t from-black/85 via-black/45 to-transparent" />
 
       {/* Konten Rata Kanan */}
       <div
