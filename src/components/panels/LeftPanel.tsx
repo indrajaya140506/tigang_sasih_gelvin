@@ -29,7 +29,7 @@ export default function LeftPanel({ rightPanelRef, isOpened }: LeftPanelProps) {
     >
       {/* Background Image */}
       <img
-        src="/images/tu.jpg"
+        src="/images/galvin.jpeg"
         alt="Foto Gelvin"
         className="absolute inset-0 h-full w-full object-cover object-center"
       />

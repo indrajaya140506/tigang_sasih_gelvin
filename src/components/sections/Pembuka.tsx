@@ -35,7 +35,7 @@ export default function Pembuka() {
     >
       {/* Background Foto dengan Zoom Animation */}
       <Image
-        src="/images/utu.jpeg"
+        src="/images/pembuka.jpeg"
         alt="Foto pasangan Gelvin"
         fill
         priority

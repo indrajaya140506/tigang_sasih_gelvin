@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const photos = ["/images/hero.jpeg", "/images/home.jpeg", "/images/flash.jpeg"];
+const photos = ["/images/hero.jpeg", "/images/home.jpeg", "/images/hero1.jpeg"];
 
 export default function Hero() {
   const [currentPhoto, setCurrentPhoto] = useState(0);
@@ -10,7 +10,7 @@ export default function Hero() {
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentPhoto((prev) => (prev + 1) % photos.length);
-    }, 5000);
+    }, 3500);
 
     return () => clearInterval(interval);
   }, []);
@@ -26,7 +26,7 @@ export default function Hero() {
           key={photo}
           src={photo}
           alt="Foto Gelvin"
-          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[1500ms] ${
+          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[1000ms] ${
             currentPhoto === index ? "opacity-100" : "opacity-0"
           }`}
         />

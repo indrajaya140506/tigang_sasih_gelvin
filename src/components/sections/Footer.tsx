@@ -7,7 +7,7 @@ export default function Footer() {
     <footer
       className="relative flex min-h-[100svh] w-full flex-col items-center justify-end overflow-hidden bg-black px-6 pb-16 pt-20 text-center sm:pb-20"
       style={{
-        backgroundImage: "url('/images/gelvin.jpg')",
+        backgroundImage: "url('/images/galvin.jpeg')",
         backgroundSize: "cover",
         backgroundPosition: "center center",
         backgroundRepeat: "no-repeat",
@@ -23,8 +23,6 @@ export default function Footer() {
           <path d="M0 80 Q720 -10 1440 80 L1440 0 L0 0 Z" fill="#FFFFFF" />
         </svg>
       </div>
-      {/* DARK OVERLAY */}
-      <div className="absolute inset-0 bg-black/40" />
 
       {/* GRADIENT BAWAH */}
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-black/10 to-black" />
