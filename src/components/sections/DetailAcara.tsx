@@ -81,7 +81,7 @@ export default function DetailAcara() {
     >
       {/* Background Foto Gelvin */}
       <Image
-        src="/images/flash.jpeg"
+        src="/images/galery/flash.jpeg"
         alt="Foto Gelvin"
         fill
         sizes="100vw"
